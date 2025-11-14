@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Palindrome Checker</title>
+  <link rel="stylesheet" href="/palindrome.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>Palindrome Checker</h1>
+    <p class="lead">Enter text below and we'll tell you whether it's a palindrome. Spaces, punctuation, and letter-case are ignored.</p>
+
+    <div class="form-row">
+      <label for="txt" class="sr-only" hidden>Text to check</label>
+      <input id="txt" type="text" placeholder="Type a word or sentence (e.g. "A man, a plan, a canal: Panama")" autocomplete="off" />
+      <button id="checkBtn">Check</button>
+      <button id="clearBtn" class="secondary" type="button">Clear</button>
+    </div>
+
+    <div id="out" class="result" aria-live="polite">
+      <div id="badge" class="badge">?</div>
+      <div>
+        <div id="message" style="font-weight:700">Enter text and press Check</div>
+        <div id="meta" class="meta">Normalized text will appear here</div>
+      </div>
+    </div>
+
+    <footer>
+      Tip: Try <em>Race car</em>, <em>Level</em>, or <em>Never odd or even</em>.
+    </footer>
+  </main>
+
+  <script src="/palindrome.js"></script>
+</body>
+</html>
